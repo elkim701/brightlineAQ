@@ -1,0 +1,868 @@
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.533 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.209 2026/11/05T00:17:31z: 24:4c:ab:6a:e9:fe
+ 0h00:04.211 2026/11/05T00:17:31z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.505 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.181 2026/11/05T00:37:12z: 24:4c:ab:6a:e9:fe
+ 0h00:04.183 2026/11/05T00:37:12z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.463 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.139 2026/11/05T00:56:53z: 24:4c:ab:6a:e9:fe
+ 0h00:04.141 2026/11/05T00:56:53z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.453 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.129 2026/11/05T01:16:34z: 24:4c:ab:6a:e9:fe
+ 0h00:04.131 2026/11/05T01:16:34z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.494 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.170 2026/11/05T01:36:14z: 24:4c:ab:6a:e9:fe
+ 0h00:04.171 2026/11/05T01:36:14z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.460 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.136 2026/11/05T01:55:55z: 24:4c:ab:6a:e9:fe
+ 0h00:04.138 2026/11/05T01:55:55z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.458 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.134 2026/11/05T02:15:35z: 24:4c:ab:6a:e9:fe
+ 0h00:04.136 2026/11/05T02:15:35z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.468 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.144 2026/11/05T02:35:16z: 24:4c:ab:6a:e9:fe
+ 0h00:04.146 2026/11/05T02:35:16z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.491 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.167 2026/11/05T02:54:56z: 24:4c:ab:6a:e9:fe
+ 0h00:04.169 2026/11/05T02:54:56z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.454 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.130 2026/11/05T03:14:37z: 24:4c:ab:6a:e9:fe
+ 0h00:04.131 2026/11/05T03:14:37z: SSID: TEST-STA
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.460 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.136 2026/11/05T03:34:17z: 24:4c:ab:6a:e9:fe
+ 0h00:04.138 2026/11/05T03:34:17z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.461 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.137 2026/11/05T03:53:57z: 24:4c:ab:6a:e9:fe
+ 0h00:04.138 2026/11/05T03:53:57z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.460 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.137 2026/11/05T04:13:38z: 24:4c:ab:6a:e9:fe
+ 0h00:04.138 2026/11/05T04:13:38z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.460 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.138 2026/11/05T04:33:19z: 24:4c:ab:6a:e9:fe
+ 0h00:04.139 2026/11/05T04:33:19z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.460 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.136 2026/11/05T04:52:59z: 24:4c:ab:6a:e9:fe
+ 0h00:04.137 2026/11/05T04:52:59z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.464 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.140 2026/11/05T05:12:39z: 24:4c:ab:6a:e9:fe
+ 0h00:04.142 2026/11/05T05:12:39z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.458 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.135 2026/11/05T05:32:20z: 24:4c:ab:6a:e9:fe
+ 0h00:04.136 2026/11/05T05:32:20z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.464 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.141 2026/11/05T05:52:00z: 24:4c:ab:6a:e9:fe
+ 0h00:04.142 2026/11/05T05:52:00z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.464 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.141 2026/11/05T06:11:41z: 24:4c:ab:6a:e9:fe
+ 0h00:04.143 2026/11/05T06:11:41z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.463 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.139 2026/11/05T06:31:21z: 24:4c:ab:6a:e9:fe
+ 0h00:04.141 2026/11/05T06:31:21z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.455 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.132 2026/11/05T06:51:02z: 24:4c:ab:6a:e9:fe
+ 0h00:04.133 2026/11/05T06:51:02z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.512 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.188 2026/11/05T07:10:42z: 24:4c:ab:6a:e9:fe
+ 0h00:04.190 2026/11/05T07:10:42z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.507 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.183 2026/11/05T07:30:23z: 24:4c:ab:6a:e9:fe
+ 0h00:04.185 2026/11/05T07:30:23z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.504 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.180 2026/11/05T07:50:04z: 24:4c:ab:6a:e9:fe
+ 0h00:04.181 2026/11/05T07:50:04z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.460 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.137 2026/11/05T08:09:45z: 24:4c:ab:6a:e9:fe
+ 0h00:04.138 2026/11/05T08:09:45z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.505 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.181 2026/11/05T08:29:25z: 24:4c:ab:6a:e9:fe
+ 0h00:04.183 2026/11/05T08:29:25z: SSID: TEST-STA
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.501 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.177 2026/11/05T08:49:05z: 24:4c:ab:6a:e9:fe
+ 0h00:04.178 2026/11/05T08:49:05z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.464 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.140 2026/11/05T09:08:46z: 24:4c:ab:6a:e9:fe
+ 0h00:04.142 2026/11/05T09:08:46z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.464 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.140 2026/11/05T09:28:27z: 24:4c:ab:6a:e9:fe
+ 0h00:04.142 2026/11/05T09:28:27z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.462 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.138 2026/11/05T09:48:08z: 24:4c:ab:6a:e9:fe
+ 0h00:04.140 2026/11/05T09:48:08z: SSID: TEST-STA
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.571 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.247 2026/11/05T10:07:48z: 24:4c:ab:6a:e9:fe
+ 0h00:04.249 2026/11/05T10:07:48z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.455 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.131 2026/11/05T10:27:28z: 24:4c:ab:6a:e9:fe
+ 0h00:04.133 2026/11/05T10:27:28z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.462 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.138 2026/11/05T10:47:09z: 24:4c:ab:6a:e9:fe
+ 0h00:04.140 2026/11/05T10:47:09z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.461 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.138 2026/11/05T11:06:49z: 24:4c:ab:6a:e9:fe
+ 0h00:04.139 2026/11/05T11:06:49z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.460 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.137 2026/11/05T11:26:30z: 24:4c:ab:6a:e9:fe
+ 0h00:04.138 2026/11/05T11:26:30z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.465 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.142 2026/11/05T11:46:10z: 24:4c:ab:6a:e9:fe
+ 0h00:04.144 2026/11/05T11:46:10z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.467 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.144 2026/11/05T12:05:51z: 24:4c:ab:6a:e9:fe
+ 0h00:04.146 2026/11/05T12:05:51z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.501 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.178 2026/11/05T12:25:30z: 24:4c:ab:6a:e9:fe
+ 0h00:04.180 2026/11/05T12:25:30z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.492 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.169 2026/11/05T12:45:11z: 24:4c:ab:6a:e9:fe
+ 0h00:04.170 2026/11/05T12:45:11z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.491 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.167 2026/11/05T13:04:51z: 24:4c:ab:6a:e9:fe
+ 0h00:04.169 2026/11/05T13:04:51z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.501 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.178 2026/11/05T13:24:32z: 24:4c:ab:6a:e9:fe
+ 0h00:04.180 2026/11/05T13:24:32z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.464 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.141 2026/11/05T13:44:12z: 24:4c:ab:6a:e9:fe
+ 0h00:04.143 2026/11/05T13:44:12z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.472 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.149 2026/11/05T14:03:54z: 24:4c:ab:6a:e9:fe
+ 0h00:04.150 2026/11/05T14:03:54z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.468 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.146 2026/11/05T14:23:35z: 24:4c:ab:6a:e9:fe
+ 0h00:04.147 2026/11/05T14:23:35z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.509 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.186 2026/11/05T14:43:15z: 24:4c:ab:6a:e9:fe
+ 0h00:04.188 2026/11/05T14:43:15z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.460 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.137 2026/11/05T15:02:55z: 24:4c:ab:6a:e9:fe
+ 0h00:04.139 2026/11/05T15:02:55z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.468 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.145 2026/11/05T15:22:35z: 24:4c:ab:6a:e9:fe
+ 0h00:04.146 2026/11/05T15:22:35z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.461 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.138 2026/11/05T15:42:16z: 24:4c:ab:6a:e9:fe
+ 0h00:04.139 2026/11/05T15:42:16z: SSID: TEST-STA
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.463 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.Ü¤4M5í¨æ?Á«’"xZF@`áÝcÌ½Tà>`Èkü™jÚËÖIEïÞG
+cJ/)ŒßlNÑ:‘ÎQÆÜâª@?ïR æG•pÔ©>½¼F¥ŠðÍeD<µÄúŒJ Ê,mMFü¢/(^‘-æœ†)îº\S„ƒ¤»b
+ €äÉ%ø†”æÑue<ßÍ×³ÿ¸¢Z=ŸÄÑ¡ŠD¹¸Š-k˜”µ„'ÿ»¶€¶‡\g®rê?VèB¶ ‹ýÓ—ÜáÕn:–ˆ8PrÏtw:F)8Jl 5úñoZ šâ¨‡™fÉRà9lçÀ¼ã0}úoÉÂ…KÈ†â˜<8ô0óÄŸ]¸šT‘0Â©ÈE§{86¶o¾ƒ+Š­ºè/¼™Üw_›¶Õ¤'±[2,ji.ôº‚Ø¸ˆLM½*á+I¶7€`zØfÕ…€ {±üþÏtÃuàf¨½â>G7ü‚z[‡ËV?]véÔÑÜå‡
+¬¹2a¬ó÷=ïCf
+<_‡r‹úƒîmÝMÚ?à:òÒŸ™'Gg
+–ñ°»Ÿ_˜ydéÓu³Øÿ«eçå†¾þ,óî¾n8åÄHèÒÙj(½S+.îR"` âZÔ`°ª%Â¥–LqÆzt8Ê^FJ†¨•ÅhÍ\IÐ]×‚hÖú3*/¯cÚ4ˆò|Ïã„¿Ä“—V\9Qõ¨]È§2!åØtÍà&o"ß]lÂ!áÖÿÊLG%ðlDŸaÅAt¾^©Ö…ÅÓNÍ[D©Ç‡Ð/ÍÐÁÕ&ñ‘åØãØáˆm«Ä1Î'Ãü%Úžei–qäu]hPš( ÂøXÜñÊ´À/­ßpPéÚ[Ÿ" À°õ¨Îð\Ü%¸ÖHQNƒôã^­ä
+ftDkiA h6¼OÙ$Gk©Ï6/é#å­v“›  ÷¿Hü¼èçŽ€½\¥ö«k(   pÓ’n˜'—ÉtÃøÚ¦ú—ü&]]½ƒo(€Ë‚D
+?FýÓ M*Ÿƒ_y¾‡enóå5³§ß§†üÅ•Èrþ¸`SBqº+Â£•ëF®%Š†û‹ÆÓÚí °Ä›e	nû¡9‹k_\ÞôºÏéõ@Ðú<V`€×/äwpÌ,¢½t¾l÷ÝcGÞMÉQòy­Â€ê”¢È1wØú0d©ÂÜÞ	ù~)E»¦=ëØØÒ£ÿ[¢*/üœsyÜu£h	¾üøWžM”Ë?y?ÙƒÝûH·ý\r^j÷ìäÂi8Éàà†QHˆ†-§„Þ:²ëg)(mo("¯A¬W*[hÅÕþn¤J†¨ä`¦g†\'^ÛÍ•Ùt'h¤P2£üÐð1o¼k¢MŒ+Æø6µBðL4|bÍjl›^Ùƒôû}/P&‡LÒœaTñ!ÿØÌ/¾d=ø¡Ç~P
+ÍAI÷XMîè–h]U<áÒ±H{w õÒPn¶˜Wð„5‡Ñ³Cæx=ÉT®êu)šnMQß€¥‡	*€Ê¬NhõÞòŸ¦´ò(Uˆè	ÀÁV‰nŽî5F7ìÝC fkI¸žˆkÂòF}¸‘úlÿÍ?\Òéa7¾üvö‡ÎÊ‚yÇÞEÂS n°»>)î…t'q’E<=8ƒ¢?a£ÃgÝÚ×<ò†¶&Bªø"Þ9	Ð’[¢ÿ3õœïzTè0\P9rûtbÎZT…Ã'ãƒ	1.L¡¾'$X¹jíY¥k½»f>§ÚNG¿Pþœæ·µ—¶¹ñÎáøD³¨ó‚]£Îcp
+púBy ÈÂ)ÖNëÃtÐ0sâÐ’&œÐ'¢K/€ð‹ù®A‘%Àç•àY°cÜ·‚„ 9÷¸ø, ðÉÏ=žÉ[<€SšéÃŠtæÝG¿ý™ò›8Û±‹{ßÆ+â«tÏG/™‰žf††nßu[Eå¨#¼s—€éÙøƒ,ñÛÕÃp¤¶‹VZhâíC«gH	ivaÉuá¾ÝXK’MuÕD+8É	ÿÍ¾&ÔÍ³`ƒdT$ÁHÆ&Û©À¶­ìÞ–<E¾Ýý\ftÌ-†ÈKðŠÊþ¡ìCØ}è ¢‹Ð˜pƒÃRÛî‡lŽÔ[Á)Q°p]§éòíúiÛˆx	F\ònw26“lŽØ“@å¦_™¡áöÐô
+JW}ž¦÷§¬ÇêÇ‚Pç)]çðiC*ˆ‹îò^‰‰’j/œéâHæ[g}ËÕ4	h¸•€åL$ˆ¼(#`Ñ‡­ÈýÑôÈ$špëÇÆgi|æ¨ ˜ÿäQ#?ë»ñF÷EÌí—ç[Dy,[ÇÜÞŽ3)ò?ò5pØ |Ê/jgeo"®š.ì‘…–.¿,ù=\Ã÷K‚Ë“)´N*è©KS0v58šê´ÎçKƒ“¬Ý™^¾Ð¿mèx«pî×ÿëÉ`xY‰tl’äƒG=‡z;)Ú=%2ê9.«¥/—‹'œbå¾=O1%	–+±âÈ
+}.¹ô 	¶ìðSV^
+ ×”:Æv(Cq†‡Ï	”ÿØàš–Ä0§›5§"JnÜöÜŸ'¼Âµ¸»Ïód´)¸Kòpö‘‘á´abwacìõÂP´PP„7Ês™‘„"7Ë»³W2Diºj­€.ß0¿yüˆ›j–WOâÙŽ³'ÓWXAÛ»€žæš©øÖçlOÔ= <JFFªeo¶˜ iÜÊägËXáÒ×ÊˆeGÍÜh‚±6¼®¨ãÅ2†óTØŠ!²òŒ=1 ·ç|ÁëB±ÈœþoÝv—'kÐ£¸†dÁhæqË/l=Æà‡7Sk÷š`dC¬¨yÝçnÙqsÅz§}(	vÚuœ?®Œ±ä*à”’*Óª¬õÉ“#Œa¾{Ù°QL˜…†[\ÅCŽÏŠ>9tòÚ‹ÒDBˆ@£w¼õ|hu’Åo‰ŽøüE1óe²µ“j{[ËÛ|~·B˜7Ë³wÇâê1˜&ô/\ˆË§ñ¤w[ý%æáëÄ\j%ðõÀ›ÒÂ6|üº$<¼7œGà¦ƒœµ?iZ®ˆ¨Nïvÿ¸?0ÆÔ‘ìâø×‚²ë|ÿø2¹”•”JÄ(jMT8tÜ~¦¾šªÔ[-¡šçã³»VúrÔ·zÈ.TêÙñ9þPÐ’l±#„¢ÜèOÑ¿—iÍ.G9pbã£	{EÍ©hlŠ8¼ÔbpûšçDðªhA_}µVq$¬éÈöhÆðuÏ.SR„»û;NG‘ž¾'d@.3È\'AM­§6‚F-w¿<²4v!ûB ¨Õ	àøÿ™ÂÔ·§Pix+ø+–ä0v8[„t¼¼æk¥Ÿˆ`tÁòGÙÀ®cn£ÊÒ\ñk€
+‘À§Gs·…$wªˆ\qÓÂ†Ô!`Ã³â=ƒÀ[-f?H†¬è"ê-ÁAÔwÊ¸.)¦ÁŠàÅí3øÝm|t´0×ˆoÝH€oºñÆÝc
+u{g<³}¥‘9òG2Æ‚’ßpâ‘9W¢rÞ”o ¡[iÆðàÌJ¨N)®4§Ë\›21Ãå·œ
+Á†Vb¾âÅ[9ìö®äœÏ'G*¢·.ÌB)‡;rrÃYÍ‡Y%NôžÃå€ÏTë6U úX7©Œ³½¿¸Èæy$‚v¶4z/¯ŠoËBÿÄµˆ·¶pO|½ÙÓb¾NoÃ XS´%'eÃÍ¯MÌÇŸvÃvg0Ê^ûHœªóè€…êöfò‹øi@Ï"Ìƒ} .‡½Àû —CþÖWL¥AŒ©ßNŒBÄàeá®£K·Ù¦{4<¹m¥&E£èM©’‘çX(ÃV5L(Èd€ÐóýÊs‘÷Õâì’ !60°Y×ŒÃ¨€ÊNÝ&¿§rIü¼§‡õ÷ÕUjDÍ™‡e‰jSûä2%M¾¾±ç;ìëq!CRÔ˜îø§0‰Âxæ0öÒÿÜuo$ÕÒnÛuóÊ"Il´ Ù
+qœŽ±ö™,D~s†€¾‰6o@ o»FNËËåeºQòŒN(sŸ´$à4ê<í'Ë¿¬vu8t]Eu¨Ã:-jC˜28 Ô6²ÖkøƒaÉŒ(*¢ÖOyJsü«‘ŒêQŸg«UÓ7…ÓØÀKB(}‡ôúØr ôe¢cß4§S¶À:ÚX›^.}/n/+ó	%ˆ”s' ïûHò¿—oÇ­và—ïG³Á¶,7…YxÅ¨)co.è/Y²“ÃnêJÁør¢#sæÂ'™~Ó±/+9–Ðy–]èLï$UúC¹hX§ƒr™Î8Þü„ˆa@#di@¬üúþ‰¯õ¿.ùJ]ˆrc*òÌÝ7+'ïéø2„Ù:RN[zT6Ðñ×Ít÷k5d‡xªí³…Â¦>€[ªgÜd¿‹Ÿ0ù(Ä;ÙÕâ{Ü°}5äixË_Ï›ùàÂ/E[å>¶pœvh¼JÇžÙ_bTþ9€Û‘+8‚2uŒ;@`]ÀŽ‹N	<œÝ§;~_#Äö&c
+Ü	–uÙÎ6‰¤ìÕgÿz'œZÁÅru˜UuYU¢­Ú™~P“¦Ö7³K(^Ôãàr±‹Â´4'M‡òà‹z’,fˆ
+i"ÿË]úOT!ì±]4®,’Ï°M¡ÑÅçèa–ÀDã4ÆgïŽdûóù±lîÜ±³]U¨'Éà•Œ4ÿLEG¢ÎÙq¸êö¾ÄÊha]€DÔ„[WŽ7;®Þ­=úŽ-†
+Obµ"j½Š5—Æ‹ª%`Ó¶ô©;Ä¾Àªó{á»S5w^?…¾"ŠKÝxE«û%
+HZ)Ž>÷Or?bÿ§¥ˆL¹åçÕúçø¹=‘QÒ†C=~ý·€&ùpøsöŽ+vbÑØjzõzý8gÁ›t[—ˆY–A5þì€óŸ#87î¨¤‹,ñ/65i!r’ì1û»“gšfßÎøER¦9š½‰¹p6)Ÿà†êÈC‰	?MœÆÆ¥îšÿXðí’¥ØŒ%0è®+ÍÛx»{þ‡*RLš¢,í´­JmvÔGq³QIt)¬Ù8U kéß¼ªuÏCÙý°ØñrœG¼’àZ/°É{MÝVI›†¿üú°• õR·´õXìdÅlˆÇ¡zäœê#DàšÛ	°¸VZ†§#QÂºÒ
+ê¹ìð™ÊÃÛt°×ïú<DcgŠ˜<¢Â—`“àc‘0CÄZp ò rÅ¥\*SŠ^Q’V"Ûa®—à=co|8¸ëK4ì)¸+NspEtØz%F½ u+Èñhˆ¦,ñ·Þ«õCÉÒCäÌ,ÿÐs›•UtqeþM4MdtuóâC¿¾Ê<‘ÎçÌ9ÓY‹Ÿw‘^ÂMðËT'v+í…¡fèK¥ÜE@A³yîCu³êëÑÛ®äÜg 'ü'W'§Ð¢]%th³®Z4jI•´Kìä¬j;¸±s?TwëûRlã%¥¾Ð[¼Ô½_®†¬æé~ö&üfþîxQŠËœYt\)}šÐ-l2Þã¬Ùr	iš‹>fìµa&Œ ¯Y®ÝŒPu¿K¸uŽbZçÍ
+?ÿ7€sîDä¹Ëö`P›,$Á…±±4{n¢müÞæ‡T¬h‘¡Ú÷——m›ð
+a¤?šÄžõÜË=`dSæ­ý„Ú'DƒÌ[Žå•Ð¿A´»àØx®'É¥)ÇÚNÙ«ÑKìcEu;žM×—Ë—ƒT ¼“ÈôÊ¦Vù;ŸÚ†'ÎÃÙqÌ!
+¦òŸ	w²ÐÕfž¾añÊk¡SíX)Ny†ÍE"SÈŠ}¨LÉ®y@ ¥6œ¸Œd¨#v?(¯d$ª®’Éœ£.¶M{÷ªÆ5s¦Ë'(|L;<4E«
+.*TUÀ­<£â'e,·ër-Ò1òÇ‹Œ²±DÝÅí‚¿î6\H‰¬RgFÒW»‹Œ‚g	Ãã¸T9H“Á%0CŽÁ÷^9²û`]YE9Q%ãÓLÖHAU9$0úè¦ÊÁì{ÃÊœ?–½ût`å-ÑµFwe±ßÙƒXhºWÍÃ]8–ìyT7¤µ»ãAÕÄ{Ã{ywx-Ü_EÇ>á¦4N«”:QH·ÅIòÁ®³‰;÷Au·¾+Ä>UQã²ÊMÞñîlÂo”çmdÉbãí‹ ±Æ˜DÏ’Ø­¬ÈÚÌ ç8Î)—Û­Í²ìoÈPfíÏZðžãÚÉ[—ñ¼‡Sä¤'¹ªtÑ ÿó2ëLB—¿úb ¸wÅB	^B³ï/ÒÃæf{KÏ'Ž¡y|sÑ½ ­MTñª‡èXÄ´ÖG4dÐØOÚ§sM2Í¼kâSPýN¼„‡é{]›~§á—°¶É2V_’·ËáÑ{z·v2BÂ7‚K¬kf˜³Õ¤ãmpqå=™É­k!=ò’w+Waîí©¶°8ÐP‚™òìšmÓW(?ƒ¬ÚZŠÀ“î™VnÏn…ÎK†1cüÙ…ñþAC¨á ”+Í:ãaÕ†´|£f3Q6aü¶yŽÅßÍ³ÉlûJSµ£"èú­@\ÈÕÌ8&÷rYÅr¹,ïÜ!.q°ÊF(M×_ÐÖ%óèb„Å¤’Ê)~ly»´LÄ&}<,õ4„MŸ„5^:ásë(˜(»Ø›Y7—R88ÀkƒQ‘J¢Šj¨6Ç½1¢ÈôjÔ¶EåˆTÖµ]mYñŸ3z‹ÿ¬pŠØ5Û?Í†oÎ’JtHTj³?VCýc³6¶’sÐËô^}ãhCî²M ƒ|Z—,á7’qq¾u_n¼Cä]5°ÿ'­ÝàêÉ,*ðKz×D‘/;Õ¼< hƒDñ.…ÁÑ_Îƒ¤Í|ƒé—{ºÝÒ/Âó€ÀmÒ÷>¨	ê3­Ÿ½rÅy>KÃEuš¦Dÿ3ñ1'¾°Ë%qúª Œ‹{U/×›íÁ+<úþ*2mg¾½ÿqíòÞšÄ<KÝÑÝ@¥p`€ƒAEcæ{MI)…ò¢w6Ø!Õ¨¼$7bØ¢âÍIOz‘¿Ù×¹î~znb•'cù!~µ´§}i)/s v/½Å·e‹8WG5ÑQ×–»™ÀÜ¾ß.%t¶:vàÔÄçŸ"“	†
+&‘*É£Ð5zŽô=Íª««3ä›ÐFkíòîPçµo2Ï™Rê7I¾Ô¤:ZnJÆ?l:fÈo—íUüÛ<H–Ì²ª:R;.Œ¸ÙÃŒtÅmv#œ^*ßšÀÔËIê	¥h
+Ûuùi[6‚'HUf ¬šïÃÒš·JÇDeÑBÃÆ^NAÚøMTÔâ§47¬††„·­·œsru˜(Šƒ
+³:)²ÿ*¡¨‚tp}×*ŒH©KgS^ƒDKf˜WÖÚÿ˜ìó<×¯µüÄªóŠT¾ûÓbóì#¡IƒE¯<ümh6Ö37`j%:öü²IæÙ;J5à+ÒÚ?Ï¥rÁSr%äWqþøïÅ7F×¸]ðqÕÓ­Ä¢´¨rIø»PÈÇ
+K0AÁVøí2FÝ Á0’y´¬Ù$ñ)?‚Ñ!tèŽš£1Ýø+Þ"³Uà»>V[®dC*û0sæ½R£¡Ìº±°Xñ|¾ß¿È­æ«.ÜrâÞÿÓ+ãï BÉ¸ÚÜ¾×õ]?[1f³×’”P*)te‚PÄItÞ/„ƒ-'Þ‘ü¬ô™{“ïáe¨Šæ.qq7›å\Ì"MÚ‘–û5!cöS]qU¸ƒqZŒ½r`·”ÌàöèPHd©fOEFxÿ!0’d¦jªœ;]¨ïKÞÞ­µ¼:6O¼ `±ß.å uRò!ò—,®¤ívüOpžáBJ£8¤ï¡aúË¡—i´öyÑ\Í¹Î…aËd¨­,¼îÈ‚Ÿâ:ÈH-SÒßj?Âì¯ùˆM»¶š¨b˜_Œ ²}ž¶™½l	~ƒ^LÅ¥ø=&n¨p©qG_,2aæà®„ßEA%æzûG{ÃiiJßÑ|Á9!^‰Š¡>ª8§•’i.ù¥Š"KÕuO¥Í•µs4è>E¸g~k ÿƒÊC8Ä|úSÉIô¥5¡@ê60&6Ê4“<\÷ÍÌßŽhe2{¡P¨jÅ{"˜a”û§_¸ a­óðW :ô-W„#Nzé‰ÿR}fwßÁU<Òß)E$D‹%œtº‡z­¾ø¿cý ŒØ)c™.ÄžJÂšG’þù#ÊO‡ç§?×ˆ¸å#2X'·âk¸èA7®²•2göß/º2UÂ¼†ÀêüjUýˆß`»íÆ!$ïö{2¼3ñ'“Š­¢‚2ìtÄPÑ[½ð»i~&E¦ŸD^+¿RB”LìûI9ÓràÃÂûD“¾6þU©kåw´ÐUÃÎ*Ûö¯f³Q4à3Þ_ˆ;ü¡-Æ×&(rEìÌHo€
+O’gõÌToŽø.Hälªì¨Å³+Ùñ·ïíÜRËªdöÄHñïQ&&ô/~Åá@ÒcÎ÷å'£9ƒIü©·›og“ÁÜžìV¸G†ØÍÆå„-ô"¯ŠŽß;$òªó$Êòš„*×½b ‚%‰÷Åò &Ýêl˜ÛÄŸí2îÂÐ^QØaç‚œuû½Á*d»éKú[_n¨·rµ>—š¬õøÇ”èœ¥î¯ˆx[%æ“Rö®#°„XRõ[ßXQ;BŒâV‹sûëºð0­5ƒNÈ®?›–IPW okl­KÚ2ÍÊpÒÉþî€[)µ¢S¿!…j¿u$ð-‚Ü2 wc¨BÝwH4ï©GŸœ¸"ÑäpõBŠRÁP/üžUNsO²YÆGó£È|¥Ôâ~(þ¸0Ý
+ÆŒž6•½¼*ãEå¢!¨|Ù%â0¨}ñvruö~zQ<kvèq$¿‰Žz£«*ÝTÉ"whýó«)ð_.É–~jf Æ§[×‹öºÐjBýj±.À0…q8¯Ô+-ÃCC»×â¶œûài\YbñOb·þt',ÆÃÎ¶’5'u3$°B:ï`bóW•°Z4/AU3ã­¾jüwa9œG1êÝñºÐÂÕavl…$VÂÎõƒþ
+§õ*|SÊ@þêƒj ï†EÎ¤Í…P>¶’ÚpüÔÌ"± @f@‚Ã}ú[¥ddDúýëZ"3ë;tRp<6‘Ã~ëžvZ÷¸ý|4FëèÀn›ˆyf‡Óe[CÓN/ü¤âú¾N&¡;F¡&¯N§rÕ.%_–uX(cÞ£Æ‚±CùÛ-ë&ëY×u+½Âk\¹Ö«4K\´¼¡½ròà‡w)Zã ÈZŽbLåŽÀ^.æùˆ…¶Wf6&dà2	B‰#Uºýrƒ»*Ç-d¸:¸½¨ÅÙS;èçÿ·nœv3ºÿ9³Îß¶£*Ò¬&“àå
+¾’\æÜõ/:õSò£÷\G
+Ô!xJÎ*	{7Ž&ÝuˆDð–}úÊ‡&FÛS!¦&
+üÁì^à?ö'œc|10‡ÁYL ë€íˆÛ¥hÉëa[ÛÈ¯9^P.Æ˜^#	Š~e,Poë®ðôÆ²ÜhDõìf®5¶­ÜD•%~ŽÒ;²šøá`è¢k
+nu·t´j{¦ª2ªÒ©æèW€òJ„³Ó84=\ª´r$úiÈº•Å•,ÿ/}îFwÌk1æl"\s\8J
+ æö-8*S
+ AûÿÕ^;9Üì¦É|šÙÇx¨ÔÝ¦(PgÃTWÂà)åY?í©}†R¨É:©í¥8¥ùâYáDÞ[	ån'§{ÀNÀ!	d/7Ú,¢ÿ¶VH@G£Ò·¥Ëj#7´»N$ö	Âh1ä¿ïd¡yˆ×ÜÆEcu³Žæ°Žm|4_»48åöÅN-¬ãåa¹ofõâw"SãR÷a_„ƒt1à3e"<½Þ´cS°žpÝgRµÛ ¸Êžo´¾O±ÍKÊØ,#uwš©4ð‰¥æ[ü'ÏYåïãažŽUaq[jhnA!œ(œ3S®Ø)2åµ¤tÖN¦„Ð‚[S¶œ6¿‰òyøyàÅ¶l8¤Dô™4æô`0ª/Æ„m3^¥è#ÌýnÄ\þ§Pí6(?qÌp§Mƒ©é¦“ºøpïnÔTƒKoØ§£qNae··;obd¢ÎÊàûeuÈ:Èx‘Ì?±ÛŠý¾SŒ’³±¼ó™í	êUÓiŽã11œ¨èx[Èò³áBE)Èˆñ‚MS	ÉhëXeÔÈG^Xèî »'¨ñ‹
+‰:¹&¢àYx
+A§•l§'¡&’ãeÀêƒ%¡@09ŽJØÀ©F,E®s–îŒ«NSQWÁöüÐìhqÄ¼nÉ#3Ï3¿Ì‰¥«	ei#ÜŠü¤:§»ö+Xâ¸šËÎb›É¡—u‰k½ŠB›Õcâ‡öï{8I{(”T›ñÒžÒ`$‹“¨‘Ö×W]†(‘Hê·›ï|wÐçê›žC„ó¨Ç%øleƒw!(~]½­>qH°êAa›#†ŠOCñþÄƒyÁaU8W1è/hæÝÔÍCñ¾C])YâÔÉ6P¿Ÿû	eY!w&>0m'{ýI?A	1V.þÈÛïB0?ëÒ~$T¾¦ñòKåòÞµ‚¦ÀÊ1^U}¦›JlšYd°ÇPü—WSü5äèZ¼¦ŒåmÉˆÆ=áƒ’"xZFA`áÝcH'¼>`Èkü™)•… SeÏŠELG—JcB­÷lNÑ2°æR5ÆÜâNÀípÜd„òÁpÔ©6œ”g;¥ŠèìMD<µÄúŒx=ì\}r¿ñy(N‘-î½®Æº\SŒ¢Œ¿b9€ÖùÎ·¥Öå9Â#<ÏÍß<›Ü¢Z=—å>É‚ŠL‹¿Š¼/5"(Ë]”¥„/Þ5šž€¶‡TF†tê†ƒë½r„ºÌã¢®’n*–‰©qJÏtn.8X 5úñoZ šâ¨‡™fÉRà9lçÀ¼á0}úoÉÂ…KÈ†â˜<8ô0óÄŸ]¸šT‘0Â¨ÈE§{86¶o¾ƒ+Š­ºè/¼™Üw_›¶Õ¤'±[2,ki.ôº‚Ø¸ˆLM½*á+I¶7€`zØfÕ…€ {±üþÏtÃuàf¨½â>G7ü‚z[‡ËV?]véÔÑÜç‡
+¬¹:a¬ó÷=ïCf
+<_‡r‹úƒîmÝMÚ?à:òÒŸ™Gg
+–ñ°»Ÿ_˜ydéÓw³Øÿ«Ðeçå†¾þ,óî¾n8åDHèÒÙj(½S+.îR"` âZÔ`°ª%Â¥–LqÆzt8Ê^FJ†¨•ÅhÍ\IÑ]×‚hÖú3*/¯cÚ4ˆò|Ïã„¿Ä“—V\9Qõ¨]È§2!åØtÍà&o"ß]lÂ!áÖÿÊlG%ðlDŸaÅAt¾^©Ö…ÅÓNÍ[D¡Ç‡Ð/ÍÐÁÕ&ñ‘‰åØãØáˆm«Ä1Î'Ãü%Úžei–qäu]hPš( ÂøXÜñÊ´à/­ßpPéÚ[Ÿ" À°õ¨Îð\Ü%¸ÖHQNƒôã^­ä
+fvDkiA h6¼OÙ$Gk¡Ï6/é#å­f“› °÷¿Hü¼èçŒ€½\¥ö«k(   pÓ’n˜'—ÉtÃøÚ¦ú—ü&]]½ƒo(€Ï‚D
+?BýÓ M*Ÿƒ_y¾‡enóå5³§ß§†üÅ•Èrþ¸`SBqº+Â¢•ëF®%Š†û‹ÆÓÚí °Ä›e	nû¡y‹k_\ÞtºÏéõ@Ðú<V`€×/äupÌ,¢½t¾l÷ÝcGÞMÉQòy­Â€ê”¢È1Øú0d©ÂÜÞ	ù~)E»¢=ëØØÒ£ÿ[¢*/üœsyÜu£h	¾üøWžM”Ë?y?ÙƒÝûH·ý\r^j÷ìäÂi8éàà†QHˆ†-€§„Þ:²ëç)(mo("¯A¬W*[hÅÕþn¤J†¨ä`¦g†\'^ÛÍ•Ùt'h¤P2£üÐð1o¼k¢MŒ+Æø6µBñL|bÍjl›^Ùƒôû}/P&‡LÒœaTñ!ÿØÌ/¾d=ø¡Ç~P
+ÍAI÷\Mîè–h]U<áÒ±H{w õÚPn¶˜Wð„5‡Ñ³Cæx=ÉT®êu)šnMQß€¥‡	*€Ê¬NhõÞòŸ¦´ò(Uˆè	ÀÁV‰nŽî5F7ìÝC fkI¸žˆkÂòF}¸‘úlÿÍ?\Òéa7¾üvö‡ÎÊ‚yÇÞEÂS n°»>	î…t'q–E<=8ƒ¢?a£ÃgÝÚ×<ò†¶&Bªø"Þ9	Ð’[¢ÿ3õœïx\è0\P9rûtbÎZT…Ã'ãƒ	1.L¡¾'$X½jíY¥k½»f>§ÚNG¿Pþœæ·µ—¶¹ñÎáøD³¨ó’]£Îcp
+púBy ÈÂ)ÖNëÃtÐ0sâÐ’&œÐ'¢K/€p‹ù®A‘%Àå•àY°cÜ·‚„ 9÷¸ø, ðÉÏ=žÉ[<€SšéËŠtæÝG¿ý™ò›<Ú‘‹{ßÆ+â«tÏG/™‰žf††nßu[Eå¨#¼q—€éÙøƒ,ñÛÕÃp¤¶‹VZhâíC«gH	ivaÉuá¾ÝXK’MuÕD+8É	ÿÍ¾&ÔÍ³`ƒdT$ÁHÆ&Û©À¶­ìÞ–<G¾Ýý\ftÌ-†ÈKðšÊþ¡ìCØ}è ¢‹Ð˜pƒÃRÛî‡lŽÔ[Á)Q°p]§éòíúiÛˆx	F\önw26“lŽØ“@å¦_™¡áöÐô
+JW}ž¦÷§¬ÇêÇ‚Pç)]çðiC*ˆ‹îò^‰‰’j/œéâHæ[g}ËÕ4	h¸•€ÅL$ˆ¼(#`Ñ‡­ÈýÑôÈ$špëÇÆgi|æ¨ ˜ÿäQ#?ë»ñF÷EÌí—çSDy,[ÇÜÞŽ3)ò?ò5pØ |Ê/bgeo"®Š.ì…–

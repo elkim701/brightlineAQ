@@ -1,0 +1,18 @@
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.559 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.237 2026/11/18T00:11:32z: 24:4c:ab:6a:e9:fe
+ 0h00:04.239 2026/11/18T00:11:32z: SSID: TMOBILE-7E2D
+1 BSEC warning code : 100

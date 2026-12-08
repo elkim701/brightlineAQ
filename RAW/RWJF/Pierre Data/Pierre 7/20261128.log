@@ -1,0 +1,1372 @@
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.574 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.253 2026/11/28T00:04:52z: 24:4c:ab:6b:16:c4
+ 0h00:04.255 2026/11/28T00:04:52z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.525 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.204 2026/11/28T00:24:33z: 24:4c:ab:6b:16:c4
+ 0h00:04.205 2026/11/28T00:24:33z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.521 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.200 2026/11/28T00:44:14z: 24:4c:ab:6b:16:c4
+ 0h00:04.201 2026/11/28T00:44:14z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.523 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.202 2026/11/28T01:03:55z: 24:4c:ab:6b:16:c4
+ 0h00:04.204 2026/11/28T01:03:55z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.522 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.201 2026/11/28T01:23:36z: 24:4c:ab:6b:16:c4
+ 0h00:04.203 2026/11/28T01:23:36z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.568 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.247 2026/11/28T01:43:18z: 24:4c:ab:6b:16:c4
+ 0h00:04.248 2026/11/28T01:43:18z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.616 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.295 2026/11/28T02:02:59z: 24:4c:ab:6b:16:c4
+ 0h00:04.297 2026/11/28T02:02:59z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.522 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.201 2026/11/28T02:22:40z: 24:4c:ab:6b:16:c4
+ 0h00:04.203 2026/11/28T02:22:40z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.572 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.249 2026/11/28T02:42:21z: 24:4c:ab:6b:16:c4
+ 0h00:04.251 2026/11/28T02:42:21z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.567 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.244 2026/11/28T03:02:02z: 24:4c:ab:6b:16:c4
+ 0h00:04.246 2026/11/28T03:02:02z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.621 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.298 2026/11/28T03:21:43z: 24:4c:ab:6b:16:c4
+ 0h00:04.299 2026/11/28T03:21:43z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.620 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.297 2026/11/28T03:41:25z: 24:4c:ab:6b:16:c4
+ 0h00:04.299 2026/11/28T03:41:25z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.620 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.296 2026/11/28T04:01:06z: 24:4c:ab:6b:16:c4
+ 0h00:04.297 2026/11/28T04:01:06z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.620 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.295 2026/11/28T04:20:48z: 24:4c:ab:6b:16:c4
+ 0h00:04.297 2026/11/28T04:20:48z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.614 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.290 2026/11/28T04:40:29z: 24:4c:ab:6b:16:c4
+ 0h00:04.291 2026/11/28T04:40:29z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.576 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.252 2026/11/28T05:00:11z: 24:4c:ab:6b:16:c4
+ 0h00:04.253 2026/11/28T05:00:11z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.520 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.196 2026/11/28T05:19:52z: 24:4c:ab:6b:16:c4
+ 0h00:04.197 2026/11/28T05:19:52z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.574 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.250 2026/11/28T05:39:33z: 24:4c:ab:6b:16:c4
+ 0h00:04.252 2026/11/28T05:39:33z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.568 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.243 2026/11/28T05:59:14z: 24:4c:ab:6b:16:c4
+ 0h00:04.245 2026/11/28T05:59:14z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.612 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.288 2026/11/28T06:18:55z: 24:4c:ab:6b:16:c4
+ 0h00:04.289 2026/11/28T06:18:55z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.526 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.202 2026/11/28T06:38:36z: 24:4c:ab:6b:16:c4
+ 0h00:04.203 2026/11/28T06:38:36z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.614 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.290 2026/11/28T06:58:17z: 24:4c:ab:6b:16:c4
+ 0h00:04.292 2026/11/28T06:58:17z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.568 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.243 2026/11/28T07:17:58z: 24:4c:ab:6b:16:c4
+ 0h00:04.245 2026/11/28T07:17:58z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.576 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.252 2026/11/28T07:37:40z: 24:4c:ab:6b:16:c4
+ 0h00:04.253 2026/11/28T07:37:40z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.614 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.289 2026/11/28T07:57:21z: 24:4c:ab:6b:16:c4
+ 0h00:04.291 2026/11/28T07:57:21z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.568 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.243 2026/11/28T08:17:02z: 24:4c:ab:6b:16:c4
+ 0h00:04.245 2026/11/28T08:17:02z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.526 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.202 2026/11/28T08:36:43z: 24:4c:ab:6b:16:c4
+ 0h00:04.204 2026/11/28T08:36:43z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.565 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.240 2026/11/28T08:56:24z: 24:4c:ab:6b:16:c4
+ 0h00:04.242 2026/11/28T08:56:24z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.573 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.248 2026/11/28T09:16:05z: 24:4c:ab:6b:16:c4
+ 0h00:04.250 2026/11/28T09:16:05z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.524 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.200 2026/11/28T09:35:46z: 24:4c:ab:6b:16:c4
+ 0h00:04.202 2026/11/28T09:35:46z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.533 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.209 2026/11/28T09:55:27z: 24:4c:ab:6b:16:c4
+ 0h00:04.210 2026/11/28T09:55:27z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.574 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.250 2026/11/28T10:15:09z: 24:4c:ab:6b:16:c4
+ 0h00:04.252 2026/11/28T10:15:09z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.560 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.237 2026/11/28T10:34:50z: 24:4c:ab:6b:16:c4
+ 0h00:04.238 2026/11/28T10:34:50z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.656 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.332 2026/11/28T10:54:31z: 24:4c:ab:6b:16:c4
+ 0h00:04.333 2026/11/28T10:54:31z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.574 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.250 2026/11/28T11:14:13z: 24:4c:ab:6b:16:c4
+ 0h00:04.252 2026/11/28T11:14:13z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.524 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.200 2026/11/28T11:33:54z: 24:4c:ab:6b:16:c4
+ 0h00:04.201 2026/11/28T11:33:54z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.526 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.202 2026/11/28T11:53:35z: 24:4c:ab:6b:16:c4
+ 0h00:04.204 2026/11/28T11:53:35z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.570 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.246 2026/11/28T12:13:16z: 24:4c:ab:6b:16:c4
+ 0h00:04.248 2026/11/28T12:13:16z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.614 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.291 2026/11/28T12:32:57z: 24:4c:ab:6b:16:c4
+ 0h00:04.292 2026/11/28T12:32:57z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.570 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.247 2026/11/28T12:52:38z: 24:4c:ab:6b:16:c4
+ 0h00:04.248 2026/11/28T12:52:38z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.563 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.240 2026/11/28T13:12:20z: 24:4c:ab:6b:16:c4
+ 0h00:04.242 2026/11/28T13:12:20z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.662 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.339 2026/11/28T13:32:01z: 24:4c:ab:6b:16:c4
+ 0h00:04.340 2026/11/28T13:32:01z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.581 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.257 2026/11/28T13:51:42z: 24:4c:ab:6b:16:c4
+ 0h00:04.258 2026/11/28T13:51:42z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.620 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.296 2026/11/28T14:11:23z: 24:4c:ab:6b:16:c4
+ 0h00:04.297 2026/11/28T14:11:23z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.570 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.246 2026/11/28T14:31:04z: 24:4c:ab:6b:16:c4
+ 0h00:04.247 2026/11/28T14:31:04z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.574 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.250 2026/11/28T14:50:45z: 24:4c:ab:6b:16:c4
+ 0h00:04.252 2026/11/28T14:50:45z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.573 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.249 2026/11/28T15:10:26z: 24:4c:ab:6b:16:c4
+ 0h00:04.251 2026/11/28T15:10:26z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.578 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.254 2026/11/28T15:30:07z: 24:4c:ab:6b:16:c4
+ 0h00:04.256 2026/11/28T15:30:07z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.523 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.199 2026/11/28T15:49:48z: 24:4c:ab:6b:16:c4
+ 0h00:04.200 2026/11/28T15:49:48z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.528 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.204 2026/11/28T16:09:30z: 24:4c:ab:6b:16:c4
+ 0h00:04.206 2026/11/28T16:09:30z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.572 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.249 2026/11/28T16:29:11z: 24:4c:ab:6b:16:c4
+ 0h00:04.250 2026/11/28T16:29:11z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.521 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.197 2026/11/28T16:48:52z: 24:4c:ab:6b:16:c4
+ 0h00:04.199 2026/11/28T16:48:52z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.569 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.246 2026/11/28T17:08:33z: 24:4c:ab:6b:16:c4
+ 0h00:04.247 2026/11/28T17:08:33z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.570 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.247 2026/11/28T17:28:14z: 24:4c:ab:6b:16:c4
+ 0h00:04.248 2026/11/28T17:28:14z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.527 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.203 2026/11/28T17:47:55z: 24:4c:ab:6b:16:c4
+ 0h00:04.205 2026/11/28T17:47:55z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.525 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.202 2026/11/28T18:07:36z: 24:4c:ab:6b:16:c4
+ 0h00:04.204 2026/11/28T18:07:36z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.624 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.300 2026/11/28T18:27:17z: 24:4c:ab:6b:16:c4
+ 0h00:04.302 2026/11/28T18:27:17z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.569 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.245 2026/11/28T18:46:58z: 24:4c:ab:6b:16:c4
+ 0h00:04.247 2026/11/28T18:46:58z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.523 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.200 2026/11/28T19:06:39z: 24:4c:ab:6b:16:c4
+ 0h00:04.201 2026/11/28T19:06:39z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.567 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.244 2026/11/28T19:26:20z: 24:4c:ab:6b:16:c4
+ 0h00:04.245 2026/11/28T19:26:20z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.615 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.291 2026/11/28T19:46:01z: 24:4c:ab:6b:16:c4
+ 0h00:04.293 2026/11/28T19:46:01z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.568 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.245 2026/11/28T20:05:42z: 24:4c:ab:6b:16:c4
+ 0h00:04.246 2026/11/28T20:05:42z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.566 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.242 2026/11/28T20:25:23z: 24:4c:ab:6b:16:c4
+ 0h00:04.244 2026/11/28T20:25:23z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.574 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.250 2026/11/28T20:45:04z: 24:4c:ab:6b:16:c4
+ 0h00:04.252 2026/11/28T20:45:04z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.567 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.244 2026/11/28T21:04:46z: 24:4c:ab:6b:16:c4
+ 0h00:04.245 2026/11/28T21:04:46z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.572 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.248 2026/11/28T21:24:27z: 24:4c:ab:6b:16:c4
+ 0h00:04.250 2026/11/28T21:24:27z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.521 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.198 2026/11/28T21:44:08z: 24:4c:ab:6b:16:c4
+ 0h00:04.200 2026/11/28T21:44:08z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.574 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.250 2026/11/28T23:03:49z: 24:4c:ab:6b:16:c4
+ 0h00:04.252 2026/11/28T23:03:49z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.622 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.299 2026/11/28T23:23:31z: 24:4c:ab:6b:16:c4
+ 0h00:04.300 2026/11/28T23:23:31z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
+
+ ets Jan  8 2013,rst cause:1, boot mode:(3,7)
+
+load 0x4010f000, len 1384, room 16 
+tail 8
+chksum 0x2d
+csum 0x2d
+v8b899c12
+~ld
+
+
+7.04
+ 0h00:00.586 1970/01/01T08:00:00z: SPIFFS Active
+ 0h00:04.262 2026/11/28T23:43:12z: 24:4c:ab:6b:16:c4
+ 0h00:04.264 2026/11/28T23:43:12z: SSID: WARPDRIVE REVIVED 2.0
+1 BSEC warning code : 100
+
+1 BSEC warning code : 100
